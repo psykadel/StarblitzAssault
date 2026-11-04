@@ -61,6 +61,8 @@ For Windows and macOS users, we provide pre-built releases that don't require Py
 
 ### From Source
 
+Python 3.11 or later is required.
+
 ```bash
 # Clone the repository
 git clone https://github.com/psykadel/StarblitzAssault.git
