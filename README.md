@@ -84,6 +84,12 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Build
+
+With the virtual environment active, run `bash dist/build_mac.sh` on macOS or `dist\build_windows.bat` in Windows Command Prompt from the project root. Both scripts use the included icons.
+
+If you change `starblitz-icon.png`, run `python utilities/icon_maker.py` to regenerate the Windows icon. On macOS this also regenerates the Mac icon using `iconutil`.
+
 ## Gameplay
 
 ### Controls
@@ -107,9 +113,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **NumPy**  
 Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). *Array programming with NumPy*. _Nature_, 585(7825), 357–362. [https://doi.org/10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2)
-
-**Pillow**  
-Clark, A. (2024). *Pillow (Version 11.2.1)* [Computer software]. [https://github.com/python-pillow/Pillow](https://github.com/python-pillow/Pillow)
 
 **Pydub**  
 Robertson, J. (2021). *Pydub (Version 0.25.1)* [Computer software]. [https://github.com/jiaaro/pydub](https://github.com/jiaaro/pydub)
